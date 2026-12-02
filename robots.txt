@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://thiegoaraujo35.github.io/security-portfolio/sitemap.xml
